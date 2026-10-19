@@ -1,17 +1,18 @@
 Welcome to the all-human-accessible-website wiki!
 
-Handmatige tests
+# **Handmatige tests**
 
-keyboard: bij het gebruiken van tab is duidelijk te zien welk interactieve element is geselecteerd. Deze elementen worden allemaal in logische volgorde geselecteerd, het begint van links en gaat zo naar links ieder element af. Verder werken de links en knoppen op de website goed wanneer je de enter en spatie toets gebruikt.
+**keyboard:** bij het gebruiken van tab is duidelijk te zien welk interactieve element is geselecteerd. Deze elementen worden allemaal in logische volgorde geselecteerd, het begint van links en gaat zo naar links ieder element af. Verder werken de links en knoppen op de website goed wanneer je de enter en spatie toets gebruikt.
 
-Screen reader: de screen reader werkt ook naar behoren.
+**Screen reader:** de screen reader werkt ook naar behoren.
 
-Interactive elements en headings and landmarks:
+**Interactive elements en headings and landmarks:**
 
-Interactive elements (interactieve elementen), knoppen, links, menu's en zoekvelden: alle elementen zijn duidelijk en werken op de juiste manier.
-Headings (koppen), h1, h2 en h3.: X
-Landmarks (paginaonderdelen):
-Landmarks helpen screenreadergebruikers om snel naar onderdelen van een pagina te gaan.
+**Interactive elements (interactieve elementen), knoppen, links, menu's en zoekvelden:** alle elementen zijn duidelijk en werken op de juiste manier.
+**Headings (koppen), h1, h2 en h3.:** X
+**Landmarks (paginaonderdelen):**
+
+_Landmarks helpen screenreadergebruikers om snel naar onderdelen van een pagina te gaan._
 De kopjes en informatie op de site staan duidelijk. De belangrijke onderdelen van de website zijn makkelijk te herkennen. (header, nav,main,footer). De kopjes staan duidelijk en je kan als gebruiker meteen goed zien welke informatie daaronder valt.
 
 
