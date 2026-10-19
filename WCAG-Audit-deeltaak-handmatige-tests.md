@@ -11,6 +11,7 @@ Welcome to the all-human-accessible-website wiki!
 **1. Interactive elements (interactieve elementen), knoppen, links, menu's en zoekvelden:** alle elementen zijn duidelijk en werken op de juiste manier.
 **2. Headings (koppen), `h1`, `h2` en `h3`.:** X
 **3. Landmarks (paginaonderdelen):**
+
 _Landmarks helpen screenreadergebruikers om snel naar onderdelen van een pagina te gaan._
 
 De kopjes en informatie op de site staan duidelijk. De belangrijke onderdelen van de website zijn makkelijk te herkennen. (`header`, `nav`,`main`,`footer`). De kopjes staan duidelijk en je kan als gebruiker meteen goed zien welke informatie daaronder valt.
