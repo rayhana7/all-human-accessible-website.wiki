@@ -4,7 +4,7 @@ Welcome to the all-human-accessible-website wiki!
 
 **keyboard:** bij het gebruiken van tab is duidelijk te zien welk interactieve element is geselecteerd. Deze elementen worden allemaal in logische volgorde geselecteerd, het begint van links en gaat zo naar links ieder element af. Verder werken de links en knoppen op de website goed wanneer je de enter en spatie toets gebruikt.
 
-**Screen reader:** de screen reader werkt ook naar behoren.
+**Screen reader:** de screen reader werkt opzichtig prima, alleen in het leest het weleens letterlijk alles voor, dus ook tekentjes, dit kan misschien wat verwarrend zijn. De screen reader leest niet alle kopjes goed wanneer je erop klikt, hij ziet bijvoorbeeld ''je bevindt je op kop 1'', verder is de screen reader duidelijk wanneer je op woordjes klikt. 
 
 **Interactive elements en headings and landmarks:**
 
