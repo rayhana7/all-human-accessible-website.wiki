@@ -1,4 +1,4 @@
-**# Lighthouse Accessibility test:**
+**#Lighthouse Accessibility test:**
 
 De score van de site is een 90, dat is best toegankelijk.
 
