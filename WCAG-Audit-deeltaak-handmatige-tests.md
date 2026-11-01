@@ -8,7 +8,7 @@ Welcome to the all-human-accessible-website wiki!
 
 **Interactive elements en headings and landmarks:**
 
-**1. Interactive elements (interactieve elementen), knoppen, links, menu's en zoekvelden:** alle elementen zijn duidelijk en werken op de juiste manier.
+**1. Interactive elements (interactieve elementen), knoppen, links, menu's en zoekvelden:** alle elementen zijn duidelijk en reageren goed wanneer je erop klikt en zijn ook met het toetsenbord te bedienen. Hierdoor kan een gebruiker makkelijk door de website navigeren. 
 
 **2. Headings (koppen), `h1`, `h2` en `h3`:** de site heeft duidelijke en herkenbare koppen, de informatie is overzichtelijk verdeeld. hierdoor kan de gebruiker makkelijk zien welke informatie bij welk kopje hoort. 
 
