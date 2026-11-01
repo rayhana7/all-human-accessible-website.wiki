@@ -24,3 +24,6 @@ Het gebruiken van een titel-attribuut.
 Links met dezelfde bestemming moeten dezelfde beschrijving hebben, zodat gebruikers het doel van de link kunnen begrijpen en kunnen beslissen of ze de link willen volgen.
 <img width="1396" height="656" alt="image" src="https://github.com/user-attachments/assets/49c7966a-0dbe-409a-afa7-153bf7151cbc" />
 
+_**Oplossing in code:**_
+
+links een duidelijke tekst geven in code die aangeeft waar de link naartoe gaat
