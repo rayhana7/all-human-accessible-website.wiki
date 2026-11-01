@@ -14,7 +14,7 @@ Welcome to the all-human-accessible-website wiki!
 
 **3. Landmarks (paginaonderdelen):**
 
-_Landmarks helpen screenreadergebruikers om snel naar onderdelen van een pagina te gaan._
+_Landmarks helpen screenreadergebruikers om snel naar onderdelen van een pagina te gaan._ Deze werken ook goed en zijn duidelijk herkenbaar. 
 
 De kopjes en informatie op de site staan duidelijk. De belangrijke onderdelen van de website zijn makkelijk te herkennen. (`header`, `nav`,`main`,`footer`). De kopjes staan duidelijk en je kan als gebruiker meteen goed zien welke informatie daaronder valt.
 
