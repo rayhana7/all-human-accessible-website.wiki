@@ -1,1 +1,2 @@
-Welcome to the all-human-accessible-website wiki!
+Hier heb ik mijn tests gedocumenteerd !
+
